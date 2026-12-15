@@ -1,0 +1,6 @@
+int color pixel_dark_bg 0x0
+int color pixel_light_bg 0x0
+int drawable ic_launcher_background 0x0
+int drawable ic_launcher_foreground 0x0
+int mipmap ic_launcher 0x0
+int style PixelTheme 0x0

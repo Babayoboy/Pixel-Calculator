@@ -1,0 +1,6 @@
+dev.joshi.pixelcalculator:style/PixelTheme = 0x7f040000
+dev.joshi.pixelcalculator:mipmap/ic_launcher = 0x7f030000
+dev.joshi.pixelcalculator:drawable/ic_launcher_foreground = 0x7f020001
+dev.joshi.pixelcalculator:drawable/ic_launcher_background = 0x7f020000
+dev.joshi.pixelcalculator:color/pixel_light_bg = 0x7f010001
+dev.joshi.pixelcalculator:color/pixel_dark_bg = 0x7f010000

@@ -1,0 +1,8 @@
+dev.joshi.pixelcalculator.app-pngs-0 /home/joshi/AndroidStudioProjects/PixelCalculator/app/build/generated/res/pngs/debug
+dev.joshi.pixelcalculator.app-updated_navigation_xml-1 /home/joshi/AndroidStudioProjects/PixelCalculator/app/build/generated/updated_navigation_xml/debug
+dev.joshi.pixelcalculator.app-packageDebugResources-2 /home/joshi/AndroidStudioProjects/PixelCalculator/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+dev.joshi.pixelcalculator.app-packageDebugResources-3 /home/joshi/AndroidStudioProjects/PixelCalculator/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+dev.joshi.pixelcalculator.app-debug-4 /home/joshi/AndroidStudioProjects/PixelCalculator/app/build/intermediates/merged_res/debug/mergeDebugResources
+dev.joshi.pixelcalculator.app-debug-5 /home/joshi/AndroidStudioProjects/PixelCalculator/app/src/debug/res
+dev.joshi.pixelcalculator.app-main-6 /home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/res
+gradleHome-0 /home/joshi/.gradle

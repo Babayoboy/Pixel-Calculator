@@ -1,0 +1,7 @@
+dev.joshi.pixelcalculator
+color pixel_dark_bg
+color pixel_light_bg
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+style PixelTheme

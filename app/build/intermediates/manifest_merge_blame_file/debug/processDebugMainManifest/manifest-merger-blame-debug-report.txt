@@ -1,0 +1,58 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="dev.joshi.pixelcalculator"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="36" />
+9-->INJECTED
+10
+11    <application
+11-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:2:5-20:19
+12        android:allowBackup="false"
+12-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:8:9-36
+13        android:appCategory="productivity"
+13-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:5:9-43
+14        android:debuggable="true"
+15        android:extractNativeLibs="false"
+15-->INJECTED
+16        android:icon="@mipmap/ic_launcher"
+16-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:3:9-43
+17        android:label="Pixel Calculator"
+17-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:7:9-41
+18        android:roundIcon="@mipmap/ic_launcher"
+18-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:4:9-48
+19        android:supportsRtl="true"
+19-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:9:9-35
+20        android:testOnly="true"
+21        android:theme="@style/PixelTheme" >
+21-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:6:9-42
+22        <activity
+22-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:10:9-19:20
+23            android:name="dev.joshi.pixelcalculator.MainActivity"
+23-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:11:13-41
+24            android:exported="true"
+24-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:13:13-36
+25            android:screenOrientation="portrait" >
+25-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:12:13-49
+26            <intent-filter>
+26-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:14:13-18:29
+27                <action android:name="android.intent.action.MAIN" />
+27-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:15:17-69
+27-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:15:25-66
+28
+29                <category android:name="android.intent.category.LAUNCHER" />
+29-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:16:17-77
+29-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:16:27-74
+30                <category android:name="android.intent.category.APP_CALCULATOR" />
+30-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:17:17-83
+30-->/home/joshi/AndroidStudioProjects/PixelCalculator/app/src/main/AndroidManifest.xml:17:27-80
+31            </intent-filter>
+32        </activity>
+33    </application>
+34
+35</manifest>
