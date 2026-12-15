@@ -1,0 +1,8 @@
+<resources>
+    <style name="PixelTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/pixel_dark_bg</item>
+        <item name="android:statusBarColor">@color/pixel_dark_bg</item>
+        <item name="android:navigationBarColor">@color/pixel_dark_bg</item>
+    </style>
+    <color name="pixel_dark_bg">#141B10</color>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <style name="PixelTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/pixel_light_bg</item>
+        <item name="android:statusBarColor">@color/pixel_light_bg</item>
+        <item name="android:navigationBarColor">@color/pixel_light_bg</item>
+    </style>
+    <color name="pixel_light_bg">#93AB63</color>
+</resources>
