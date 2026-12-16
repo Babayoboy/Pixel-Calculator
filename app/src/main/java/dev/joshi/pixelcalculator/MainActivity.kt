@@ -3,7 +3,6 @@ package dev.joshi.pixelcalculator
 import android.app.Activity
 import android.graphics.Color
 import android.graphics.drawable.GradientDrawable
-import android.graphics.drawable.LayerDrawable
 import android.os.Bundle
 import android.view.Gravity
 import android.view.View
@@ -12,6 +11,7 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import java.util.Calendar
 import java.util.Locale
+import kotlin.math.pow
 import kotlin.math.roundToInt
 
 class MainActivity : Activity() {
@@ -19,7 +19,7 @@ class MainActivity : Activity() {
     private enum class Panel { CALC, HISTORY, SETTINGS }
 
     private var themeMode = ThemeMode.LIGHT
-    private var tintStage = 10 // 1..10 (10 = max green matching reference)
+    private var tintStage = 10 // 1..10 (10 = max green matchingsome ignore stuff reference)
     private var contrastStage = 10 // 1..10 (10 = max contrast)
     private var scientificMode = false
     private var radiansMode = false
@@ -68,8 +68,8 @@ class MainActivity : Activity() {
         ThemeMode.LIGHT -> false
         ThemeMode.DARK -> true
         ThemeMode.SUN -> {
-            val hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
-            hour < 6 || hour >= 19
+            val hour = Calendar.getInstance()[Calendar.HOUR_OF_DAY]
+            hour !in 6..18
         }
     }
 
@@ -647,7 +647,7 @@ class MainActivity : Activity() {
 
     private fun parse(value: String) = value.toDoubleOrNull() ?: 0.0
     private fun calculate(a: Double, b: Double, op: Char) = when (op) {
-        '+' -> a + b; '-' -> a - b; '*' -> a * b; '^' -> Math.pow(a, b); '/' -> if (b == 0.0) Double.NaN else a / b; else -> b
+        '+' -> a + b; '-' -> a - b; '*' -> a * b; '^' -> a.pow(b); '/' -> if (b == 0.0) Double.NaN else a / b; else -> b
     }
     private fun symbol(op: Char) = when (op) { '*' -> 'X'; '/' -> '÷'; '-' -> '-'; '^' -> '^'; else -> '+' }
     private fun format(value: Double): String {
