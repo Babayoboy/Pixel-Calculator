@@ -126,7 +126,7 @@ class MainActivity : Activity() {
                 )
                 insets
             }
-            setBackgroundColor(bg())
+            background = PixelGridDrawable(bg(), ink(), dp(1).toFloat())
         }
 
         // Top-left MODE: BASIC / MODE: SCI button
@@ -157,7 +157,7 @@ class MainActivity : Activity() {
         val lcd = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(12), dp(10), dp(12), dp(10))
-            background = borderBox(bg(), ink(), 2)
+            background = borderBox(Color.TRANSPARENT, ink(), 2)
         }
 
         val topLineText = when {
@@ -308,7 +308,7 @@ class MainActivity : Activity() {
         val panel = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(12), dp(12), dp(12), dp(12))
-            background = borderBox(bg(), ink(), 2)
+            background = borderBox(Color.TRANSPARENT, ink(), 2)
         }
         panel.addView(
             PixelTextView(this, "HISTORY", pixelSizeDp = 2.2f, color = ink(), align = PixelTextView.Align.LEFT),
@@ -363,7 +363,7 @@ class MainActivity : Activity() {
         val panel = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(12), dp(12), dp(12), dp(12))
-            background = borderBox(bg(), ink(), 2)
+            background = borderBox(Color.TRANSPARENT, ink(), 2)
         }
 
         panel.addView(
@@ -558,21 +558,9 @@ class MainActivity : Activity() {
         cornerRadius = 0f
     }
 
-    private fun pixelShadowBox(fill: Int, stroke: Int, borderDp: Int, shadowDp: Int): LayerDrawable {
-        val shadow = GradientDrawable().apply {
-            setColor(stroke)
-            cornerRadius = 0f
-        }
-        val face = GradientDrawable().apply {
-            setColor(fill)
-            setStroke(dp(borderDp), stroke)
-            cornerRadius = 0f
-        }
-        val s = dp(shadowDp)
-        return LayerDrawable(arrayOf(shadow, face)).apply {
-            setLayerInset(0, s, s, 0, 0)
-            setLayerInset(1, 0, 0, s, s)
-        }
+    private fun pixelShadowBox(fill: Int, stroke: Int, borderDp: Int, @Suppress("UNUSED_PARAMETER") shadowDp: Int): GradientDrawable {
+        val flatFill = if (fill == keyBg()) Color.TRANSPARENT else fill
+        return borderBox(flatFill, stroke, borderDp)
     }
 
     private fun press(key: String) {

@@ -1,9 +1,17 @@
 package dev.joshi.pixelcalculator
 
 import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.BitmapShader
 import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.ColorFilter
 import android.graphics.Paint
+import android.graphics.PixelFormat
+import android.graphics.Shader
+import android.graphics.drawable.Drawable
 import android.view.View
+import kotlin.math.roundToInt
 
 /**
  * Crisp 5x7 pixel-grid bitmap font renderer for authentic retro digital / LCD display.
@@ -129,4 +137,49 @@ class PixelTextView(
         val y = (height - textH) / 2f
         PixelFont.drawText(canvas, text, x, y, px, paint)
     }
+}
+
+/**
+ * Tiled retro LCD pixel-matrix background drawable so the pixel grid is subtly visible.
+ */
+class PixelGridDrawable(
+    bgColor: Int,
+    inkColor: Int,
+    cellSizePx: Float
+) : Drawable() {
+    private val size = cellSizePx.roundToInt().coerceAtLeast(3)
+    private val paint = Paint().apply {
+        isAntiAlias = false
+        val tile = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
+        val c = Canvas(tile)
+        c.drawColor(bgColor)
+        val linePaint = Paint().apply {
+            isAntiAlias = false
+            color = Color.argb(
+                24,
+                Color.red(inkColor),
+                Color.green(inkColor),
+                Color.blue(inkColor)
+            )
+            strokeWidth = 1f
+        }
+        c.drawLine(0f, 0f, size.toFloat(), 0f, linePaint)
+        c.drawLine(0f, 0f, 0f, size.toFloat(), linePaint)
+        shader = BitmapShader(tile, Shader.TileMode.REPEAT, Shader.TileMode.REPEAT)
+    }
+
+    override fun draw(canvas: Canvas) {
+        canvas.drawRect(bounds, paint)
+    }
+
+    override fun setAlpha(alpha: Int) {
+        paint.alpha = alpha
+    }
+
+    override fun setColorFilter(colorFilter: ColorFilter?) {
+        paint.colorFilter = colorFilter
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun getOpacity(): Int = PixelFormat.OPAQUE
 }
