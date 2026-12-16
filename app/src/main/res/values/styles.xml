@@ -5,4 +5,5 @@
         <item name="android:navigationBarColor">@color/pixel_light_bg</item>
     </style>
     <color name="pixel_light_bg">#93AB63</color>
+    <color name="pixel_dark_bg">#141B10</color>
 </resources>
